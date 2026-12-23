@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ShalomTag</string>
+    <string name="title_activity_main">ShalomTag</string>
+    <string name="package_name">de.shalomtag.app</string>
+    <string name="custom_url_scheme">de.shalomtag.app</string>
+</resources>

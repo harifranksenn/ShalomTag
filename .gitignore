@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+*.apk
+
+# Local database & runtime data
+server/data/
+
+# Android local/build files
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/assets/public/
+android/capacitor-cordova-android-plugins/build/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

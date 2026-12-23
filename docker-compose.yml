@@ -1,0 +1,14 @@
+services:
+  shalomtag:
+    build: .
+    ports:
+      - "3001:3001"
+    volumes:
+      - shalomtag_data:/data
+    environment:
+      - PORT=3001
+      - SHALOMTAG_DB_PATH=/data/shalomtag.db
+    restart: unless-stopped
+
+volumes:
+  shalomtag_data:
